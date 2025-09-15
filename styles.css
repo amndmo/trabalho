@@ -1,0 +1,101 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #eef2f3;
+  margin: 0;
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.layout {
+  display: flex;
+  gap: 40px;
+}
+
+.calculator {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  padding: 30px;
+  width: 360px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+label {
+  display: block;
+  margin: 15px 0 5px;
+  font-weight: 600;
+}
+
+select, input[type="number"] {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.3s ease;
+}
+
+select:focus, input[type="number"]:focus {
+  outline: none;
+  border-color: #007BFF;
+}
+
+button {
+  margin-top: 25px;
+  width: 100%;
+  background-color: #007BFF;
+  color: white;
+  font-size: 1.1rem;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.result-container {
+  margin-top: 25px;
+  padding: 15px;
+  background-color: #e6f0ff;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  color: #0056b3;
+  min-height: 40px;
+}
+
+.thermometer-container {
+  display: flex;
+  align-items: flex-end;
+  height: 200px;
+  padding: 20px;
+}
+
+.thermometer {
+  width: 40px;
+  height: 100%;
+  background: #ccc;
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.thermometer-fill {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: red;
+  transition: height 0.5s ease;
+  height: 0%;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculadora de Temperaturas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="layout">
+  <div class="calculator">
+    <h1>Calculadora de Temperaturas</h1>
+
+    <form id="tempForm">
+      <label for="conversion">Escolha a conversão:</label>
+      <select id="conversion" required>
+        <option value="1">Celsius → Fahrenheit</option>
+        <option value="2">Fahrenheit → Celsius</option>
+        <option value="3">Celsius → Kelvin</option>
+        <option value="4">Kelvin → Celsius</option>
+      </select>
+
+      <label for="temperature" id="inputLabel">Digite a temperatura em Celsius (C°):</label>
+      <input type="number" id="temperature" step="any" required />
+
+      <button type="submit">Calcular</button>
+    </form>
+
+    <div class="result-container" id="resultContainer"></div>
+  </div>
+
+  <div class="thermometer-container">
+    <div class="thermometer">
+      <div class="thermometer-fill" id="thermometerFill"></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
